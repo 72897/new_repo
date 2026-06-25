@@ -1,0 +1,139 @@
+{
+  "kind": "tfidf-vector-store",
+  "chunks": [
+    {
+      "id": "chunk-001",
+      "page_start": 1,
+      "page_end": 2,
+      "heading": "Document opening",
+      "text": "[page 1]\nMaster Services Agreement \u2014 CWZ-MSA-2026-0518\nCONFIDENTIAL\nCloudWayZ Solutions LLP | Pune, Maharashtra, India | CIN: AAB-1234\nPage 1\n MASTER SERVICES AGREEMENT\n (Cloud Migration & Managed Services)\nThis Master Services Agreement (this \u201cAgreement\u201d) is entered into and made effective as of the 15th day of\nMay, 2026 (the \u201cEffective Date\u201d), by and between:\nPROVIDER:\nCLOUDWAYZ SOLUTIONS LLP, a Limited Liability Partnership incorporated\nunder the laws of India, having its principal place of business at 4th Floor, Tech Park\nOne, Pune \u2013 411006, Maharashtra, India (hereinafter referred to as \u201cCloudWayZ\u201d or\nthe \u201cProvider\u201d);\nAND\nCLIENT:\nNORDHAVEN ANALYTICS INC., a corporation organized and existing under the\nlaws of the State of Delaware, USA, having its registered office at 200 Park Avenue,\nSuite 1400, New York, NY 10166 (hereinafter referred to as \u201cNordhaven\u201d or the\n\u201cClient\u201d);\nCloudWayZ and Nordhaven shall each be referred to as a \u201cParty\u201d and collectively as the \u201cParties\u201d.\nAuthorised Signatories:\nFor CloudWayZ Solutions LLP \u2014 Siddhartha Patil, Designated Partner\nFor Nordhaven Analytics Inc. \u2014 Aarav Mehta, Chief Financial Officer (CFO)\n[page 2]\nMaster Services Agreement \u2014 CWZ-MSA-2026-0518\nCONFIDENTIAL\nCloudWayZ Solutions LLP | Pune, Maharashtra, India | CIN: AAB-1234\nPage 2"
+    },
+    {
+      "id": "chunk-002",
+      "page_start": 2,
+      "page_end": 2,
+      "heading": "RECITALS\nWHEREAS, the Client desires to migrate its existing on-premises analytics infrastructure to a cloud-native",
+      "text": "[page 2]\nenvironment hosted on Amazon Web Services and to retain ongoing managed services thereafter;\nWHEREAS, the Provider is engaged in the business of providing cloud migration, DevOps, and managed\nservices and represents that it possesses the expertise, personnel, and resources to perform the Services\ndescribed herein;\nWHEREAS, the Parties wish to set forth the terms and conditions under which the Provider shall perform the\nServices for the Client;\nNOW, THEREFORE, in consideration of the mutual covenants and agreements contained herein, and for\nother good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the\nParties agree as follows:"
+    },
+    {
+      "id": "chunk-003",
+      "page_start": 2,
+      "page_end": 2,
+      "heading": "1. DEFINITIONS",
+      "text": "[page 2]\nCapitalised terms used in this Agreement shall have the meanings set forth in this Section 1, unless otherwise\ndefined herein or in any Schedule attached hereto. In the event of any conflict between definitions in the body\nof this Agreement and any Schedule, the definitions in the relevant Schedule shall prevail.\n\u201cAffiliate\u201d means with respect to a Party, any entity that directly or indirectly controls, is controlled by, or is\nunder common control with such Party.\n\u201cConfidential Information\u201d means all non-public information of either Party, in any form, disclosed to the\nother Party in connection with this Agreement, including without limitation technical, financial, business,\ncustomer, and strategic information.\n\u201cDeliverables\u201d means the materials, reports, software, and other outputs to be developed and delivered by\nProvider as set forth in Schedule A.\n\u201cEffective Date\u201d means shall have the meaning ascribed to it on the cover page of this Agreement.\n\u201cFees\u201d means the fees payable by Client to Provider under Section 4 of this Agreement, as further detailed in\nSchedule A.\n\u201cServices\u201d means the cloud migration, infrastructure setup, and managed services to be performed by Provider\nas described in Section 2 below, and as further specified in the Statement of Work attached hereto as Schedule\nA.\n\u201cTerm\u201d means the period commencing on the Effective Date and continuing until the expiration or earlier\ntermination of this Agreement in accordance with Section 11."
+    },
+    {
+      "id": "chunk-004",
+      "page_start": 2,
+      "page_end": 3,
+      "heading": "2. SERVICES",
+      "text": "[page 2]\n2. SERVICES\n2.1 Scope of Services. Subject to the terms and conditions of this Agreement, Provider shall perform the\nservices described in this Section 2 and as further detailed in Schedule A (the \u201cServices\u201d). The Services shall\ninclude, without limitation: (i) migration of Client's existing analytics workloads from its on-premises data\ncentre to Amazon Web Services (\u201cAWS\u201d); (ii) configuration of cloud-native infrastructure including but not\nlimited to compute, storage, networking, and identity management; (iii) implementation of CI/CD pipelines;\nand (iv) ongoing managed services as set forth in Schedule B.\n[page 3]\nMaster Services Agreement \u2014 CWZ-MSA-2026-0518\nCONFIDENTIAL\nCloudWayZ Solutions LLP | Pune, Maharashtra, India | CIN: AAB-1234\nPage 3\n2.2 Change Orders. Any material change to the Services or Deliverables shall require a written change order\nsigned by both Parties (a \u201cChange Order\u201d). No Change Order shall be effective unless agreed upon in writing\nand signed by authorised representatives of both Parties.\n2.3 Subcontracting. Provider may engage Affiliates and pre-approved third-party subcontractors to perform\nportions of the Services, provided that Provider shall remain primarily liable for the performance of all\nServices."
+    },
+    {
+      "id": "chunk-005",
+      "page_start": 3,
+      "page_end": 3,
+      "heading": "3. TERM",
+      "text": "[page 3]\nThe term of this Agreement shall commence on the Effective Date and, unless earlier terminated in accordance\nwith Section 11, shall continue for an initial period of twenty-four (24) months (the \u201cInitial Term\u201d), with\nautomatic renewal for successive twelve (12) month periods (each a \u201cRenewal Term\u201d) unless either Party\nprovides written notice of non-renewal to the other Party at least ninety (90) days prior to the expiration of the\nthen-current Term."
+    },
+    {
+      "id": "chunk-006",
+      "page_start": 3,
+      "page_end": 4,
+      "heading": "4. FEES AND PAYMENT",
+      "text": "[page 3]\n4. FEES AND PAYMENT\n4.1 Headline Fee. In consideration of the Services to be rendered by Provider during the Initial Term, Client\nshall pay Provider a fee of USD 75,000 (United States Dollars Seventy-Five Thousand) (the \u201cHeadline Fee\u201d),\npayable in accordance with the payment schedule set forth in Schedule A. The Headline Fee is exclusive of all\napplicable taxes, duties, surcharges, and out-of-pocket reimbursable expenses.\n4.2 Fee. For the avoidance of doubt, the term \u201cFee\u201d as used in this Agreement and any cross-reference herein,\nshall refer to the True Effective Fee defined in Section 4.3 below, and not the Headline Fee, except where the\ncontext expressly indicates otherwise.\n4.3 True Effective Fee and Cloud Infrastructure Surcharge. Notwithstanding anything to the contrary\ncontained in Section 4.1 above, the Parties acknowledge and agree that the Headline Fee does not include the\nCloud Infrastructure Surcharge described herein. Provider shall add to the Headline Fee a non-discountable\nsurcharge of ten percent (10%) of the Headline Fee to account for AWS infrastructure provisioning, baseline\nreserved instance commitments, and third-party tooling licences required to deliver the Services (the \u201cCloud\nInfrastructure Surcharge\u201d). In addition, Client agreed during pre-contract negotiations to a one-time\nonboarding fee of USD 5,000 (the \u201cOnboarding Fee\u201d), which shall be invoiced together with the first\ninstallment. Accordingly, the total fee payable by Client during the Initial Term, inclusive of the Cloud\nInfrastructure Surcharge and the Onboarding Fee but exclusive of taxes, shall be USD 82,500 (United States\nDollars Eighty-Two Thousand Five Hundred) (the \u201cTrue Effective Fee\u201d). All references in this Agreement and\nits Schedules to \u201cthe Fee\u201d, \u201cthe Fees\u201d, or the amount payable hereunder shall be construed to mean the True\nEffective Fee unless the specific section in which the term appears refers expressly to the Headline Fee.\n4.4 Reimbursable Expenses. Client shall reimburse Provider for reasonable, pre-approved out-of-pocket\nexpenses actually incurred in connection with the Services, provided that the aggregate reimbursable expenses\nduring any twelve (12) month period shall not exceed INR 5,00,000 (Indian Rupees Five Lakhs) without the\nprior written consent of Client. Reimbursable expenses shall be invoiced monthly together with supporting\ndocumentation.\n4.5 Late Payment. Any undisputed amount not paid within thirty (30) days of the invoice date shall accrue a\nlate fee of USD 1,500 per week or the INR equivalent at the Reserve Bank of India reference rate prevailing on\nthe due date, whichever is higher, until paid in full.\n[page 4]\nMaster Services Agreement \u2014 CWZ-MSA-2026-0518\nCONFIDENTIAL\nCloudWayZ Solutions LLP | Pune, Maharashtra, India | CIN: AAB-1234\nPage 4\n4.6 Taxes. Each Party shall bear its own income taxes. Goods and Services Tax (GST), withholding taxes, and\nother indirect taxes shall be borne by Client and grossed up where applicable.\n\n[page 4]\nProvider shall deliver the following Deliverables in accordance with the milestone schedule set forth below. All\ndates are estimates and may be revised by mutual written agreement.\nMilest\none\nDeliverable\nTarget Date\nFee %\nReleased\nM1\nDiscovery & Assessment Report: inventory of on-prem\nworkloads, dependency map, target AWS architecture\ndiagram, risk register\n05/06/2026\n20%\nM2\nLanding Zone & Networking Setup: AWS Organisations,\nVPCs, Transit Gateway, IAM baseline, Control Tower\nguardrails\nJune 5, 2026\n25%\nM3\nMigration Wave 1 (covers two sub-deliverables, see\nbelow):\n(a) Data warehouse migration to Amazon Redshift, including\nschema conversion and historical data backfill;\n(b) Migration of three (3) tier-1 analytical workloads to\nAmazon EMR with cutover runbook\n30 August 2026\n30%\nM4\nManaged Services Handover: runbooks, SOPs, on-call\nrotation setup, CloudWatch dashboards, monthly reporting\ncadence established\n15-Oct-2026\n15%\nM5\nFinal Acceptance: 30-day stabilisation period complete, all\nopen Severity-1 and Severity-2 issues resolved or waived in\nwriting\nTo be determined\n10%\nTotal Fee Released Against Milestones: 100% of the Fee (as defined in Section 4.2)."
+    },
+    {
+      "id": "chunk-007",
+      "page_start": 4,
+      "page_end": 4,
+      "heading": "6. REPRESENTATIONS AND WARRANTIES",
+      "text": "[page 4]\n6.1 Each Party represents and warrants that it has full power and authority to enter into this Agreement and to\nperform its obligations hereunder.\n6.2 Provider warrants that the Services shall be performed in a professional and workmanlike manner consistent\nwith industry standards.\n6.3 DISCLAIMER. EXCEPT AS EXPRESSLY SET FORTH IN THIS AGREEMENT, PROVIDER MAKES\nNO OTHER WARRANTIES, EXPRESS OR IMPLIED, INCLUDING WITHOUT LIMITATION THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE."
+    },
+    {
+      "id": "chunk-008",
+      "page_start": 4,
+      "page_end": 5,
+      "heading": "7. INDEMNIFICATION",
+      "text": "[page 5]\nMaster Services Agreement \u2014 CWZ-MSA-2026-0518\nCONFIDENTIAL\nCloudWayZ Solutions LLP | Pune, Maharashtra, India | CIN: AAB-1234\nPage 5\nEach Party (the \u201cIndemnifying Party\u201d) shall indemnify, defend, and hold harmless the other Party (the\n\u201cIndemnified Party\u201d) from and against any third-party claims arising out of (a) the Indemnifying Party's\nbreach of this Agreement, (b) gross negligence or wilful misconduct of the Indemnifying Party, or (c)\ninfringement by the Indemnifying Party of any third-party intellectual property right."
+    },
+    {
+      "id": "chunk-009",
+      "page_start": 5,
+      "page_end": 5,
+      "heading": "8. LIMITATION OF LIABILITY",
+      "text": "[page 5]\nEXCEPT FOR (i) BREACHES OF CONFIDENTIALITY, (ii) INDEMNIFICATION OBLIGATIONS, OR\n(iii) GROSS NEGLIGENCE OR WILFUL MISCONDUCT, THE AGGREGATE LIABILITY OF EITHER\nPARTY UNDER THIS AGREEMENT SHALL NOT EXCEED THE FEES PAID OR PAYABLE BY\nCLIENT TO PROVIDER DURING THE TWELVE (12) MONTHS PRECEDING THE EVENT GIVING\nRISE TO THE CLAIM. IN NO EVENT SHALL EITHER PARTY BE LIABLE FOR ANY INDIRECT,\nINCIDENTAL, CONSEQUENTIAL, SPECIAL, OR PUNITIVE DAMAGES."
+    },
+    {
+      "id": "chunk-010",
+      "page_start": 5,
+      "page_end": 5,
+      "heading": "9. CONFIDENTIALITY",
+      "text": "[page 5]\nEach Party shall hold the other Party's Confidential Information in strict confidence and shall not disclose, use,\nor reproduce such Confidential Information except as expressly permitted by this Agreement. The\nconfidentiality obligations set forth in this Section 9 shall survive termination of this Agreement for a period of\nfive (5) years. Notwithstanding the foregoing, the Parties agree that the financial terms of this Agreement,\nincluding without limitation the Fee defined in Section 4.2 and the milestone fee allocations set forth in\nSection 5, shall remain confidential indefinitely."
+    },
+    {
+      "id": "chunk-011",
+      "page_start": 5,
+      "page_end": 5,
+      "heading": "10. INTELLECTUAL PROPERTY",
+      "text": "[page 5]\n10.1 Client Materials. All data, information, and materials provided by Client to Provider shall remain the sole\nproperty of Client.\n10.2 Deliverables. Subject to payment in full of the Fee, Provider hereby assigns to Client all right, title, and\ninterest in and to the Deliverables, excluding any Provider Pre-Existing IP and any general-purpose tools,\nlibraries, or know-how developed by Provider independently of this Agreement.\n10.3 Provider Pre-Existing IP. Provider retains all right, title, and interest in any tools, frameworks, scripts, or\nmethodologies developed by Provider prior to or independently of this Agreement, and grants to Client a\nperpetual, non-exclusive, royalty-free licence to use such Pre-Existing IP solely to the extent embedded in the\nDeliverables."
+    },
+    {
+      "id": "chunk-012",
+      "page_start": 5,
+      "page_end": 6,
+      "heading": "11. TERMINATION",
+      "text": "[page 5]\n11. TERMINATION\n11.1 Termination for Convenience. Either Party may terminate this Agreement for convenience upon thirty\n(30) days prior written notice to the other Party; provided, however, that any Service-specific notice periods set\nforth in Schedule B (Managed Services SLA) shall apply to the termination of the relevant Service and shall\noverride the notice period set forth in this Section 11.1.\n11.2 Termination for Cause. Either Party may terminate this Agreement for cause upon material breach by the\nother Party that remains uncured for thirty (30) days after written notice of such breach.\n11.3 Effect of Termination. Upon termination, Client shall pay all Fees accrued through the effective date of\ntermination and any non-cancellable third-party commitments incurred by Provider in connection with the\nServices.\n[page 6]\nMaster Services Agreement \u2014 CWZ-MSA-2026-0518\nCONFIDENTIAL\nCloudWayZ Solutions LLP | Pune, Maharashtra, India | CIN: AAB-1234\nPage 6"
+    },
+    {
+      "id": "chunk-013",
+      "page_start": 6,
+      "page_end": 6,
+      "heading": "12. GOVERNING LAW AND DISPUTE RESOLUTION",
+      "text": "[page 6]\nThis Agreement shall be governed by and construed in accordance with the laws of India, without regard to its\nconflict of laws principles. Any dispute arising out of or in connection with this Agreement shall be submitted\nto arbitration in Mumbai, India, in accordance with the Arbitration and Conciliation Act, 1996. The arbitral\ntribunal shall consist of three arbitrators."
+    },
+    {
+      "id": "chunk-014",
+      "page_start": 6,
+      "page_end": 7,
+      "heading": "13. MISCELLANEOUS",
+      "text": "[page 6]\n13. MISCELLANEOUS\n13.1 Entire Agreement. This Agreement, together with the Schedules attached hereto, constitutes the entire\nagreement between the Parties with respect to the subject matter hereof and supersedes all prior and\ncontemporaneous agreements, understandings, and communications, whether written or oral.\n13.2 Order of Precedence. In the event of any conflict or inconsistency between the body of this Agreement\nand any Schedule, the Schedule shall prevail. In the event of any conflict between Schedules, the more\nspecific provision shall prevail over the more general.\n13.3 Notices. All notices under this Agreement shall be in writing and shall be deemed given when delivered\npersonally, by reputable overnight courier, or by registered post to the address set forth on the cover page of this\nAgreement.\n13.4 Severability. If any provision of this Agreement is held to be invalid or unenforceable, the remaining\nprovisions shall continue in full force and effect.\n13.5 Counterparts. This Agreement may be executed in counterparts, each of which shall be deemed an\noriginal and all of which together shall constitute one and the same instrument. Electronic signatures shall be\ndeemed original signatures for all purposes.\nIN WITNESS WHEREOF, the Parties hereto have executed this Agreement as of the Effective Date.\nFor CLOUDWAYZ SOLUTIONS LLP:\nFor NORDHAVEN ANALYTICS INC.:\n_____________________________\n_____________________________\nName: Siddhartha Patil\nName: Aarav Mehta\nTitle: Designated Partner\nTitle: Chief Operating Officer (COO)\nDate: 15th May, 2026\nDate: 15th May, 2026\n[page 7]\nMaster Services Agreement \u2014 CWZ-MSA-2026-0518\nCONFIDENTIAL\nCloudWayZ Solutions LLP | Pune, Maharashtra, India | CIN: AAB-1234\nPage 7\n SCHEDULE A \u2014 STATEMENT OF WORK\n (This Schedule forms part of the Master Services Agreement and overrides any conflicting provisions in\n the body of the Agreement.)"
+    },
+    {
+      "id": "chunk-015",
+      "page_start": 7,
+      "page_end": 7,
+      "heading": "A.1 Scope of Services (Definition Override)",
+      "text": "[page 7]\nFor purposes of this Schedule A and notwithstanding the definition of \u201cServices\u201d in Section 2.1 of the\nAgreement, the term \u201cServices\u201d shall mean and include all activities expressly described in this Schedule A,\nbut shall exclude (a) any data migration activities for systems classified by Client as \u201cLegacy Mainframe\u201d in\nthe Discovery Phase, and (b) any custom application development beyond the eight (8) workloads enumerated\nin Section A.3 below. Such excluded activities shall be addressed by separate Change Order at additional fees.\n\n[page 7]\nInstallm\nent\nTrigger\nAmount (USD)\n% of Fee\n1\nSignature of Agreement (includes Onboarding Fee)\n21,500\n26.06%\n2\nM1 Sign-off\n16,500\n20%\n3\nM2 Sign-off\n20,625\n25%\n4\nM3 Sign-off\n12,375\n15%\n5\nM4 Sign-off & Final Acceptance\n11,500\n13.94%\nTotal\n82,500\n100%\nAll installments are invoiced in USD. Where Client elects payment in INR, the conversion shall be made at the SBI\nTT-selling reference rate prevailing on the invoice date."
+    },
+    {
+      "id": "chunk-016",
+      "page_start": 7,
+      "page_end": 8,
+      "heading": "A.3 Workloads in Scope",
+      "text": "[page 7]\nA.3 Workloads in Scope\nThe following eight (8) workloads are within scope for migration: (1) Customer Analytics Warehouse, (2)\nMarketing Attribution Pipeline, (3) Financial Reporting Cube, (4) Operational Dashboards, (5) Real-Time\nEvent Stream, (6) ML Training Pipeline, (7) Data Lake Ingestion Service, (8) Reporting API Gateway. Any\nother workloads shall be added by Change Order.\n[page 8]\nMaster Services Agreement \u2014 CWZ-MSA-2026-0518\nCONFIDENTIAL\nCloudWayZ Solutions LLP | Pune, Maharashtra, India | CIN: AAB-1234\nPage 8\n SCHEDULE B \u2014 MANAGED SERVICES SLA\n (This Schedule forms part of the Master Services Agreement and overrides any conflicting provisions in\n the body of the Agreement.)\n\n[page 8]\nSeverity\nDefinition\nResponse Time\nResolution Target\nSev-1\nProduction outage; complete loss of critical\nfunctionality\n15 minutes\n4 hours\nSev-2\nMajor functionality impaired; workaround\navailable\n1 hour\n1 business day\nSev-3\nMinor functionality issue; minimal user impact\n4 business hours\n5 business days\nSev-4\nCosmetic issue or enhancement request\n1 business day\nBest effort"
+    },
+    {
+      "id": "chunk-017",
+      "page_start": 8,
+      "page_end": 8,
+      "heading": "B.2 Service Credits",
+      "text": "[page 8]\nFailure to meet Sev-1 or Sev-2 resolution targets in any calendar month shall entitle Client to service credits\nequal to five percent (5%) of the monthly managed services fee per missed target, up to a maximum of twenty\npercent (20%) of the monthly managed services fee in any single month. Service credits shall be applied against\nthe next invoice and are Client's sole and exclusive remedy for any failure to meet the Service Levels."
+    },
+    {
+      "id": "chunk-018",
+      "page_start": 8,
+      "page_end": 8,
+      "heading": "B.3 Termination Notice (Override)",
+      "text": "[page 8]\nNotwithstanding Section 11.1 of the Agreement, the termination notice period applicable to the Managed\nServices described in this Schedule B shall be sixty (60) days. This longer notice period reflects the operational\nhandover and transition assistance required to ensure continuity of Client's production workloads. Termination\nof the Managed Services shall not, of itself, terminate the Agreement; the Agreement shall continue in full force\nand effect with respect to any remaining Services and Deliverables."
+    },
+    {
+      "id": "chunk-019",
+      "page_start": 8,
+      "page_end": 8,
+      "heading": "B.4 Maintenance Windows",
+      "text": "[page 8]\nB.4 Maintenance Windows\nProvider shall conduct routine maintenance during pre-agreed windows, typically Sundays between 02:00 and\n06:00 IST. Emergency maintenance may be performed with as little as one (1) hour advance notice where\nnecessary to prevent material harm to the Services.\n\u2014 END OF AGREEMENT \u2014"
+    }
+  ],
+  "note": "Vectors are rebuilt at runtime; chunk metadata is persisted for inspection."
+}
