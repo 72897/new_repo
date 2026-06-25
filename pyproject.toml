@@ -1,0 +1,21 @@
+[project]
+name = "cloudwayz-contract-rag"
+version = "0.1.0"
+description = "Track 1 contract extraction RAG pipeline for the CloudWayZ SDE Intern Challenge."
+requires-python = ">=3.11"
+dependencies = [
+  "jsonschema>=4.22.0",
+  "pypdf>=4.2.0",
+  "scikit-learn>=1.5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.2.0",
+]
+
+[project.scripts]
+contract-rag = "contract_rag.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
